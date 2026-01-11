@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasilitas - SMK Negeri 1 Makassar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px 0;
+        }
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .header-content h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        nav {
+            background-color: #164477;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            transition: background 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: #0d2d4d;
+        }
+        nav ul li a.active {
+            background-color: #0a1f3a;
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            color: #1e3c72;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2a5298;
+        }
+        section h3 {
+            color: #2a5298;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        .fasilitas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .fasilitas-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2a5298;
+        }
+        .fasilitas-card h4 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+        .fasilitas-card ul {
+            margin-left: 20px;
+        }
+        .fasilitas-card ul li {
+            margin-bottom: 5px;
+        }
+        .video-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        video {
+            width: 100%;
+            height: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        table th {
+            background-color: #1e3c72;
+            color: white;
+        }
+        table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>SMK NEGERI 1 MAKASSAR</h1>
+            <p>Unggul dalam Prestasi, Berkarakter, dan Berwawasan Global</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="jurusan.html">Jurusan</a></li>
+            <li><a href="gallery.html">Galeri</a></li>
+            <li><a href="prestasi.html">Prestasi</a></li>
+            <li><a href="fasilitas.html" class="active">Fasilitas</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Fasilitas Sekolah</h2>
+            <p>SMK Negeri 1 Makassar dilengkapi dengan berbagai fasilitas modern dan lengkap untuk mendukung proses pembelajaran yang berkualitas dan menyiapkan siswa menghadapi dunia kerja.</p>
+
+            <h3>Fasilitas Pembelajaran</h3>
+            <div class="fasilitas-grid">
+                <article class="fasilitas-card">
+                    <h4>Laboratorium Komputer</h4>
+                    <ul>
+                        <li>3 Lab dengan total 120 unit komputer</li>
+                        <li>Spesifikasi: Intel Core i5, RAM 8GB, SSD 256GB</li>
+                        <li>Koneksi internet dedicated 100 Mbps</li>
+                        <li>Software development tools lengkap</li>
+                        <li>AC dan LCD Projector di setiap lab</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Workshop Otomotif</h4>
+                    <ul>
+                        <li>Luas area 500 m²</li>
+                        <li>Engine stand training set</li>
+                        <li>Automotive diagnostic tools</li>
+                        <li>Lifting equipment</li>
+                        <li>Unit kendaraan untuk praktik</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Laboratorium Elektronika</h4>
+                    <ul>
+                        <li>Oscilloscope digital</li>
+                        <li>Function generator</li>
+                        <li>PLC training kit</li>
+                        <li>Arduino dan Raspberry Pi</li>
+                        <li>Trainer elektronika industri</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Studio Multimedia</h4>
+                    <ul>
+                        <li>30 unit PC spek grafis tinggi</li>
+                        <li>Adobe Creative Cloud license</li>
+                        <li>Wacom drawing tablet</li>
+                        <li>DSLR camera dan videography equipment</li>
+                        <li>Green screen studio</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Praktik Tata Boga</h4>
+                    <ul>
+                        <li>Dapur latih dengan peralatan standar hotel</li>
+                        <li>Oven industrial</li>
+                        <li>Mixer dan food processor</li>
+                        <li>Display area</li>
+                        <li>Ruang penyimpanan bahan</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Ruang Kelas</h4>
+                    <ul>
+                        <li>30 ruang kelas ber-AC</li>
+                        <li>Proyektor dan sound system</li>
+                        <li>Whiteboard dan papan tulis</li>
+                        <li>Kapasitas 36 siswa per kelas</li>
+                        <li>Pencahayaan dan ventilasi baik</li>
+                    </ul>
+                </article>
+            </div>
+
+            <h3>Fasilitas Penunjang</h3>
+            <div class="fasilitas-grid">
+                <article class="fasilitas-card">
+                    <h4>Perpustakaan</h4>
+                    <ul>
+                        <li>Koleksi 15.000+ buku</li>
+                        <li>E-library dengan akses digital</li>
+                        <li>Ruang baca ber-AC</li>
+                        <li>Area diskusi kelompok</li>
+                        <li>Sistem peminjaman online</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Masjid</h4>
+                    <ul>
+                        <li>Kapasitas 500 jamaah</li>
+                        <li>Tempat wudhu terpisah</li>
+                        <li>Sound system dan AC</li>
+                        <li>Perpustakaan islami</li>
+                        <li>Ruang kajian</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Fasilitas Olahraga</h4>
+                    <ul>
+                        <li>Lapangan basket outdoor</li>
+                        <li>Lapangan futsal</li>
+                        <li>Lapangan voli</li>
+                        <li>Aula serbaguna untuk badminton</li>
+                        <li>Ruang fitness</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Kantin & Koperasi</h4>
+                    <ul>
+                        <li>Kantin bersih dan sehat</li>
+                        <li>Menu makanan bergizi</li>
+                        <li>Koperasi siswa</li>
+                        <li>ATM center</li>
+                        <li>Area makan yang nyaman</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Ruang Kesehatan (UKS)</h4>
+                    <ul>
+                        <li>Tenaga kesehatan terlatih</li>
+                        <li>Peralatan P3K lengkap</li>
+                        <li>Tempat istirahat</li>
+                        <li>Obat-obatan standar</li>
+                        <li>Kerjasama dengan puskesmas</li>
+                    </ul>
+                </article>
+
+                <article class="fasilitas-card">
+                    <h4>Area Parkir</h4>
+                    <ul>
+                        <li>Parkir motor 500+ unit</li>
+                        <li>Parkir mobil 50 unit</li>
+                        <li>Petugas keamanan 24 jam</li>
+                        <li>CCTV coverage</li>
+                        <li>Sistem parkir terorganisir</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Video Tour Fasilitas</h2>
+            <div class="video-container">
+                <video controls>
+                    <source src="Profil SMKN 1 Makassar _ SMK PUSAT KEUNGGULAN 2023 (1).mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video HTML5. Silakan upgrade browser Anda.
+                </video>
+            </div>
+            <p style="text-align: center; margin-top: 10px;">
+                Video tour virtual fasilitas SMK Negeri 1 Makassar
+            </p>
+        </section>
+
+        <section>
+            <h2>Daftar Lengkap Fasilitas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Fasilitas</th>
+                        <th>Jumlah</th>
+                        <th>Kondisi</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ruang Kelas</td>
+                        <td>30</td>
+                        <td>Baik</td>
+                        <td>Ber-AC, LCD Projector</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Lab Komputer</td>
+                        <td>3</td>
+                        <td>Baik</td>
+                        <td>Total 120 unit PC</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Workshop Otomotif</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>Peralatan standar industri</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Lab Elektronika</td>
+                        <td>2</td>
+                        <td>Baik</td>
+                        <td>Trainer dan oscilloscope</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Studio Multimedia</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>30 PC spek tinggi</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Ruang Praktik Tata Boga</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>Peralatan standar hotel</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Perpustakaan</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>15.000+ koleksi buku</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Masjid</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>Kapasitas 500 jamaah</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Aula Serbaguna</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>Kapasitas 500 orang</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Lapangan Olahraga</td>
+                        <td>4</td>
+                        <td>Baik</td>
+                        <td>Basket, futsal, voli</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Kantin</td>
+                        <td>2</td>
+                        <td>Baik</td>
+                        <td>Bersih dan sehat</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>UKS</td>
+                        <td>1</td>
+                        <td>Baik</td>
+                        <td>Tenaga kesehatan terlatih</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SMK Negeri 1 Makassar. All Rights Reserved.</p>
+        <p>Jl.Andi Mangerangi No.38, Makassar, Sulawesi Selatan 90131</p>
+        <p>Email: info@smkn1makassar.sch.id | Telp: 0852-5587-6777</p>
+    </footer>
+</body>
+</html>
